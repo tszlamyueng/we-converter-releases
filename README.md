@@ -1,2 +1,16 @@
-# we-converter-releases
-We Converter macOS release distribution and signed update feeds.
+# We Converter
+
+We Converter 的 macOS 发布与更新仓库。
+
+本仓库仅用于安装包、更新清单、更新说明及必要的第三方许可和对应源码材料。We Converter 应用源码、授权码私钥、更新私钥及测试授权不在本仓库。
+
+## 当前状态
+
+目前为预览准备阶段，尚未公开发布可销售版本。Apple Developer ID 签名、公证、第三方分发材料和实体 Intel Mac 验收尚未完成。
+
+- Apple 芯片与 Intel 使用独立更新清单。
+- 更新文件需要签名校验，离线永久授权不依赖更新服务器。
+- 当前更新清单为空，不会引导用户下载未发布的版本。
+- 安装包先保存在 Release 草稿，完成检查后再正式发布。
+
+公开下载开放后，请在本仓库的 Releases 查看版本和安装说明。
