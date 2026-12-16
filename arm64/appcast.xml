@@ -1,8 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>We Converter arm64</title>
     <sparkle:bundleIdentifier>com.weconverter.mac</sparkle:bundleIdentifier>
-    <description>预览准备阶段，暂未公开发布更新。</description>
+    <item>
+      <title>We Converter 1.1.2</title>
+      <sparkle:version>112</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>1.1.2 预览：转换引擎改为从对应源码构建；附第三方许可与源码。尚未 Apple 公证，最低 macOS 14。</description>
+      <enclosure url="https://github.com/tszlamyueng/we-converter-releases/releases/download/v1.1.2-112/We-Converter-1.1.2-112-arm64.zip" sparkle:edSignature="cV6oxpdulwBVAEjXdTj6z8eUN0I7jc7yhuc2mSoYGRyMtmzUK8hGFzUFF12Ghij4i8r/OkR1/6TVbwqXYfQjAg==" length="21649033" type="application/octet-stream" />
+    </item>
   </channel>
 </rss>
